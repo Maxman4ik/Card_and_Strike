@@ -77,7 +77,7 @@ function initMatch(lobby) {
   const { hand1, hand2 } = dealHands(deck, 5, 40);
   lobby.gameState = {
     round: 1,
-    maxRounds: 10,
+    maxRounds: 5,
     scores: [0, 0],
     hands: [hand1, hand2],
     played: [null, null],
